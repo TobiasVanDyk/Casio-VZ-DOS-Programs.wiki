@@ -12,6 +12,12 @@ Photo 1 to Photo 4 has front and back details of the PCB's.
 
 Two videos of the live system are included as Video of CPU Box.mp4 and Keyboard and CPU_1.mp4.
 
+[8088-Midi-Keyboard-Controller-main.zip](https://github.com/user-attachments/files/21861071/8088-Midi-Keyboard-Controller-main.zip)
+
+[Video of CPU Box.zip](https://github.com/user-attachments/files/21861075/Video.of.CPU.Box.zip)
+
+[Video of Keyboard.zip](https://github.com/user-attachments/files/21861078/Video.of.Keyboard.zip)
+
 <img src="https://github.com/TobiasVanDyk/8088-Midi-Keyboard-Controller/blob/main/CPU%20Box%20Photo%201.jpg" width="1088" height="816" />
 
 <img src="https://github.com/TobiasVanDyk/8088-Midi-Keyboard-Controller/blob/main/CPU%20Box%20Photo%202.jpg" width="1088" height="816" />
