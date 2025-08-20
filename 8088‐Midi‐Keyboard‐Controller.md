@@ -18,12 +18,11 @@ Two videos of the live system are included as Video of CPU Box.mp4 and Keyboard 
 
 [**Video of Keyboard.zip**](https://github.com/user-attachments/files/21861078/Video.of.Keyboard.zip)
 
-<img src="https://github.com/TobiasVanDyk/8088-Midi-Keyboard-Controller/blob/main/CPU%20Box%20Photo%201.jpg" width="1088" height="816" />
+![CPU Box Photo 1](https://github.com/user-attachments/assets/d2758ae2-a21a-48a0-a229-b89d8790f2bc)
+![CPU Box Photo 2](https://github.com/user-attachments/assets/20057da6-2e5a-4a5e-9b69-58d799875fd0)
+![CPU Box Photo 3](https://github.com/user-attachments/assets/ec321cc8-9b8a-4ea3-9435-f21f8e35bc33)
+![CPU Box Photo 4](https://github.com/user-attachments/assets/10c2903f-2d22-4c12-b561-30ab06d977d1)
 
-<img src="https://github.com/TobiasVanDyk/8088-Midi-Keyboard-Controller/blob/main/CPU%20Box%20Photo%202.jpg" width="1088" height="816" />
 
-<img src="https://github.com/TobiasVanDyk/8088-Midi-Keyboard-Controller/blob/main/CPU%20Box%20Photo%203.jpg" width="883" height="684" />
-
-<img src="https://github.com/TobiasVanDyk/8088-Midi-Keyboard-Controller/blob/main/CPU%20Box%20Photo%204.jpg" width="980" height="600" />
 
 
