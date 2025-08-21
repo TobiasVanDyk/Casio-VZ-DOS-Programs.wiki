@@ -2,7 +2,7 @@
 
 Built in 1994
 
-License GPL-3.0 license Tobias van Dyk
+License GPL-3.0 Tobias van Dyk 1994
 
 Create the file 8088.ASM by:   
 ```                                    
